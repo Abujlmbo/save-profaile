@@ -26,12 +26,12 @@
       "description": "Get the SKU ID of your wishlist items",
       "author": "Abujlmbo",
       "icon": "ic_profile_24px",
-      "channels": { "latest": "1.0.0" },
+      "channels": { "latest": "1.0.1" },
       "versions": {
-        "1.0.0": {
-          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.sku-id@1.0.0.zip",
-          "sha256": "10bac23274e387f7fcddaafb36b2e83f5e6e002a5d0a102e5839597daad987d0",
-          "size": 5274,
+        "1.0.1": {
+          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.sku-id@1.0.1.zip",
+          "sha256": "37061c31263eac487dcc4de748e7f3641e06273a884c0c77496e82d0a81b17e4",
+          "size": 5317,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
