@@ -21,17 +21,17 @@
         }
       }
     },
-    "abujlmbo.wishlist-prices": {
-      "name": "Wishlist Prices",
-      "description": "Wishlist prices in USD and auto-buy with Orbs",
+    "abujlmbo.sku-id": {
+      "name": "SKU ID",
+      "description": "Get the SKU ID of your wishlist items",
       "author": "Abujlmbo",
       "icon": "ic_profile_24px",
-      "channels": { "latest": "1.0.4" },
+      "channels": { "latest": "1.0.0" },
       "versions": {
-        "1.0.4": {
-          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.wishlist-prices@1.0.4.zip",
-          "sha256": "1c5046f8d63256d6040ead69b2f3e038c469b61f252d5f81132a6f7b329ced23",
-          "size": 6381,
+        "1.0.0": {
+          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.sku-id@1.0.0.zip",
+          "sha256": "10bac23274e387f7fcddaafb36b2e83f5e6e002a5d0a102e5839597daad987d0",
+          "size": 5274,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
