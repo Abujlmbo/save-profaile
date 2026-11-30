@@ -20,6 +20,24 @@
           }
         }
       }
+    },
+    "abujlmbo.wishlist-prices": {
+      "name": "Wishlist Prices",
+      "description": "Wishlist prices in USD and auto-buy with Orbs",
+      "author": "Abujlmbo",
+      "icon": "ic_profile_24px",
+      "channels": { "latest": "1.0.0" },
+      "versions": {
+        "1.0.0": {
+          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.wishlist-prices@1.0.0.zip",
+          "sha256": "40f090b37f951c2b2c7348354a2072fff979e4f8adc925c02d293664559828e7",
+          "size": 5199,
+          "dependencies": {
+            "valenced.api": { "version": ">=1 <2" },
+            "discord": { "version": "*" }
+          }
+        }
+      }
     }
   }
 }
