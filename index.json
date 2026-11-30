@@ -26,12 +26,12 @@
       "description": "Wishlist prices in USD and auto-buy with Orbs",
       "author": "Abujlmbo",
       "icon": "ic_profile_24px",
-      "channels": { "latest": "1.0.2" },
+      "channels": { "latest": "1.0.3" },
       "versions": {
-        "1.0.2": {
-          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.wishlist-prices@1.0.2.zip",
-          "sha256": "96a7d2290d6bcb67491abfcdb3436c827e5c608f97859d91e983a9d5bc7fbc6d",
-          "size": 5975,
+        "1.0.3": {
+          "url": "https://abujlmbo.github.io/save-profaile/abujlmbo.wishlist-prices@1.0.3.zip",
+          "sha256": "83c19168e234db230697d9e13977fa99f1da5b9bfd1a2610169bce81674e5abb",
+          "size": 6137,
           "dependencies": {
             "valenced.api": { "version": ">=1 <2" },
             "discord": { "version": "*" }
